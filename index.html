@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>My Voice Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <div class="header">
+            <div class="robot">🤖</div>
+
+            <h1>Voice Assistant</h1>
+
+            <p>Your personal voice assistant</p>
+        </div>
+
+
+        <div class="assistant-box">
+
+            <div id="status">
+                Ready to listen
+            </div>
+
+            <div id="userText">
+                Tap the microphone and speak
+            </div>
+
+            <div id="assistantText">
+                Hello! How can I help you?
+            </div>
+
+        </div>
+
+
+        <button id="micButton">
+            🎙️
+        </button>
+
+        <div class="mic-text">
+            Tap to Speak
+        </div>
+
+
+        <div class="commands">
+
+            <button onclick="runCommand('time')">
+                🕐<br>
+                Time
+            </button>
+
+            <button onclick="runCommand('date')">
+                📅<br>
+                Date
+            </button>
+
+            <button onclick="runCommand('google')">
+                🌐<br>
+                Google
+            </button>
+
+            <button onclick="runCommand('youtube')">
+                ▶️<br>
+                YouTube
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
